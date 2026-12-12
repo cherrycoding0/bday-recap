@@ -71,13 +71,6 @@ export default function Home() {
       </main>
 
       <footer className="mt-12 flex max-w-md flex-col items-center gap-3 text-center text-xs text-zinc-400">
-        <a
-            href="mailto:cherrycoding0@gmail.com"
-            className="flex items-center gap-1.5 hover:text-[#FF6B8A] transition-colors"
-          >
-            <span aria-hidden="true">💌</span>
-            cherrycoding0@gmail.com
-          </a>
         <AdminLogin admin={admin} />
       </footer>
       </div>
